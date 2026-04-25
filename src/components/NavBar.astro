@@ -1,0 +1,42 @@
+---
+import catFoot from '../../public/svg/Vector.svg'
+---
+
+<nav id="navBar">
+    <div class="">
+        <img id="iconImage" src={catFoot.src}>
+        <div id="iconName">TEAM MICHIS</div>
+    </div>
+    <div class="navItems">Home</div>
+    <div class="navItems">Nosotros</div>
+    <div class="navItems">Gatos</div>
+    <div class="navItems">Donaciones</div>
+    <div class="navItems">Unete</div>
+    <div class="navItems">Contactanos</div>
+</nav>
+
+<style>
+    #navBar{
+        background-color: #A78E57;
+        width: 100%;
+        height:300px;
+
+    }
+    #iconImage{
+        display: flexbox;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    #iconName{
+        display: flex;
+        color:#FFFDE5;
+        font-size: 28px;
+        -webkit-text-stroke: 2px rgb(26 42 36 / 50%);
+        font-weight: bold;
+    }
+    .navItems{
+        color:#FFFDE5;
+        padding: 5px 10px
+    }
+</style>
